@@ -1,4 +1,5 @@
-name = input("Ввведите свое имя: ")
+name = input("Введите свое имя: ")
+lastname = input("Введите свою фамилию: ")
 
-print(name) # Линия отладки
-print(f"Hello, {name}")
+print(name) # Отладочная линия
+print(f"Hello {name} {lastname}")
